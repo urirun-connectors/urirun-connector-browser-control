@@ -29,15 +29,17 @@ from typing import Any
 
 import urirun
 
+from . import _urirun_compat
+
 CONNECTOR_ID = "browser-control"
-CONNECTOR = urirun.connector(CONNECTOR_ID, scheme="browser", target="desktop", meta={"label": "Browser Control"})
+CONNECTOR = _urirun_compat.connector(CONNECTOR_ID, scheme="browser", target="desktop", meta={"label": "Browser Control"})
 # Local headless Chrome routes (browser://chrome/...) live in the same connector.
-CHROME = urirun.connector(CONNECTOR_ID, scheme="browser", target="chrome", meta={"label": "Chrome (headless)"})
+CHROME = _urirun_compat.connector(CONNECTOR_ID, scheme="browser", target="chrome", meta={"label": "Chrome (headless)"})
 # KVM target (browser://kvm/...): drive ANY visible browser (firefox/chrome/…) by GUI —
 # launch + keyboard/mouse/screenshot/OCR-click — implemented by reusing the tellmesh
 # modules (urihim, urikvm, uriscreen) as the URI handlers. Real screen control, not
 # headless, so it works with every browser, its extensions, logins and plugins.
-KVM = urirun.connector(CONNECTOR_ID, scheme="browser", target="kvm", meta={"label": "Browser via KVM (any browser)"})
+KVM = _urirun_compat.connector(CONNECTOR_ID, scheme="browser", target="kvm", meta={"label": "Browser via KVM (any browser)"})
 
 
 _BROWSERS = {
@@ -433,7 +435,7 @@ def close(hard: bool = False, browser: str = "") -> dict[str, Any]:
 # with a debug port, then navigate / run JS / screenshot. Needs NO xdotool/ydotool and
 # works headed under Wayland (where synthetic input is otherwise blocked). Chrome-family
 # only (Firefox has its own protocol); for browser-agnostic GUI control use browser://kvm.
-CDP = urirun.connector(CONNECTOR_ID, scheme="browser", target="cdp", meta={"label": "Chrome via DevTools Protocol"})
+CDP = _urirun_compat.connector(CONNECTOR_ID, scheme="browser", target="cdp", meta={"label": "Chrome via DevTools Protocol"})
 _CDP_PORT = int(os.environ.get("CDP_PORT", "9222"))
 _CDP_CHROME = ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "chrome", "brave-browser", "microsoft-edge")
 
@@ -882,16 +884,35 @@ def cdp_screenshot(output: str = "") -> dict[str, Any]:
 # authoring surface — all derived from the declared @handlers, zero boilerplate.
 urirun_bindings = CONNECTOR.bindings
 
+@CONNECTOR.handler("browser://host/doctor/query/report", isolated=True, meta={"label": "Connector readiness report"})
+def doctor() -> dict[str, Any]:
+    """Return a safe, read-only connector readiness report for CI smoke tests."""
+    return {
+        "ok": True,
+        "connector": CONNECTOR_ID,
+        "version": _connector_version(),
+        "status": "ready",
+    }
+
+
+def _connector_version() -> str:
+    try:
+        from importlib.metadata import version
+
+        return version("urirun-connector-browser-control")
+    except Exception:
+        return "0.1.0"
+
 
 def connector_manifest() -> dict[str, Any]:
     """Full manifest: prose from connector.manifest.json + machine fields derived
     from the @handlers (routes/uriSchemes/adapterKinds), so they can't drift."""
-    return CONNECTOR.manifest(urirun.load_manifest(__package__))
+    return CONNECTOR.manifest(_urirun_compat.load_manifest(__package__))
 
 
 def main(argv: list[str] | None = None) -> int:
     """CLI entry point: subcommands + dispatch + manifest, all derived from the handlers."""
-    return CONNECTOR.cli(argv, manifest_prose=urirun.load_manifest(__package__))
+    return CONNECTOR.cli(argv, manifest_prose=_urirun_compat.load_manifest(__package__))
 
 
 if __name__ == "__main__":
