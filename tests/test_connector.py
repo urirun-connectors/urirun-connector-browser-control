@@ -19,6 +19,7 @@ from urirun_connector_browser_control import (
 
 ROUTE_OPEN = "browser://desktop/page/command/open"
 ROUTE_SCREENSHOT = "browser://desktop/page/command/screenshot"
+ROUTE_DOCTOR = "browser://host/doctor/query/report"
 
 
 def test_routes_are_isolated_subprocess_handlers():
@@ -106,7 +107,7 @@ def test_manifest_and_bindings_share_routes():
         "browser://cdp/page/query/eval",
         "browser://cdp/page/query/screenshot",
     }
-    expected = ({ROUTE_OPEN, ROUTE_SCREENSHOT, "browser://desktop/system/query/browsers"}
+    expected = ({ROUTE_OPEN, ROUTE_SCREENSHOT, ROUTE_DOCTOR, "browser://desktop/system/query/browsers"}
                 | chrome_routes | kvm_routes | cdp_routes)
     assert manifest["id"] == "browser-control"
     assert manifest["status"] == "available"

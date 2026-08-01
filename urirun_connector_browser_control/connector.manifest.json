@@ -55,6 +55,7 @@
     "browser://desktop/page/command/open",
     "browser://desktop/page/command/screenshot",
     "browser://desktop/system/query/browsers",
+    "browser://host/doctor/query/report",
     "browser://kvm/input/command/click",
     "browser://kvm/input/command/hotkey",
     "browser://kvm/input/command/type",

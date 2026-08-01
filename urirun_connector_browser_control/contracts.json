@@ -29,7 +29,11 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "url": "str", "target": "?str", "timeout": "?num" },
+      "inp": {
+        "url": "str",
+        "target": "?str",
+        "timeout": "?num"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "str",
@@ -37,10 +41,15 @@
         "executed": "?bool",
         "backend": "?str"
       },
-      "errors": ["unreachable", "degraded-backend"],
+      "errors": [
+        "unreachable",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "url": "https://example.com" },
+          "payload": {
+            "url": "https://example.com"
+          },
           "result": {
             "ok": true,
             "connector": "browser-control",
@@ -57,17 +66,28 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "url": "?str", "target": "?str", "output": "?str", "timeout": "?num" },
+      "inp": {
+        "url": "?str",
+        "target": "?str",
+        "output": "?str",
+        "timeout": "?num"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "str",
         "url": "?str",
         "output": "?str"
       },
-      "errors": ["unreachable", "precondition-unmet", "degraded-backend"],
+      "errors": [
+        "unreachable",
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "url": "https://example.com" },
+          "payload": {
+            "url": "https://example.com"
+          },
           "result": {
             "ok": true,
             "connector": "browser-control",
@@ -85,16 +105,24 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "url": "?str", "max": "?int" },
+      "inp": {
+        "url": "?str",
+        "max": "?int"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:chrome",
         "url": "?str"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "url": "https://example.com" },
+          "payload": {
+            "url": "https://example.com"
+          },
           "result": {
             "ok": true,
             "connector": "browser-control",
@@ -111,16 +139,24 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "url": "?str", "max": "?int" },
+      "inp": {
+        "url": "?str",
+        "max": "?int"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:chrome",
         "url": "?str"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "url": "https://example.com" },
+          "payload": {
+            "url": "https://example.com"
+          },
           "result": {
             "ok": true,
             "connector": "browser-control",
@@ -138,22 +174,34 @@
       "effect": "command",
       "reversible": true,
       "inverseRoute": "session/command/close",
-      "inp": { "browser": "?str", "url": "?str", "headless": "?bool" },
+      "inp": {
+        "browser": "?str",
+        "url": "?str",
+        "headless": "?bool"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "enum:kvm|cdp"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "browser": "firefox" },
+          "payload": {
+            "browser": "firefox"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
             "target": "kvm",
             "browser": "firefox",
             "error": "no binary for browser 'firefox'",
-            "tried": ["firefox", "firefox-esr"]
+            "tried": [
+              "firefox",
+              "firefox-esr"
+            ]
           }
         }
       ]
@@ -162,15 +210,23 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "text": "str", "enter": "?bool" },
+      "inp": {
+        "text": "str",
+        "enter": "?bool"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "text": "hello" },
+          "payload": {
+            "text": "hello"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -184,15 +240,27 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "keys": ["str"] },
+      "inp": {
+        "keys": [
+          "str"
+        ]
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "keys": ["ctrl", "l"] },
+          "payload": {
+            "keys": [
+              "ctrl",
+              "l"
+            ]
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -206,24 +274,44 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "url": "str", "enter": "?bool", "wait_ready": "?bool", "timeout": "?num" },
+      "inp": {
+        "url": "str",
+        "enter": "?bool",
+        "wait_ready": "?bool",
+        "timeout": "?num"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "enum:kvm|cdp",
         "url": "?str"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "url": "https://example.com" },
+          "payload": {
+            "url": "https://example.com"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
             "target": "kvm",
             "url": "https://example.com",
             "steps": {
-              "focus": { "ok": false, "connector": "browser-control", "target": "kvm", "error": "no input tool (install ydotool/xdotool)" },
-              "type": { "ok": false, "connector": "browser-control", "target": "kvm", "error": "no input tool (install ydotool for Wayland, or xdotool for X11)" }
+              "focus": {
+                "ok": false,
+                "connector": "browser-control",
+                "target": "kvm",
+                "error": "no input tool (install ydotool/xdotool)"
+              },
+              "type": {
+                "ok": false,
+                "connector": "browser-control",
+                "target": "kvm",
+                "error": "no input tool (install ydotool for Wayland, or xdotool for X11)"
+              }
             }
           }
         }
@@ -233,15 +321,25 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "x": "int", "y": "int", "button": "?str" },
+      "inp": {
+        "x": "int",
+        "y": "int",
+        "button": "?str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "x": 100, "y": 200 },
+          "payload": {
+            "x": 100,
+            "y": 200
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -255,15 +353,22 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "text": "str" },
+      "inp": {
+        "text": "str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "text": "Login" },
+          "payload": {
+            "text": "Login"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -277,12 +382,17 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "monitor": "?int" },
+      "inp": {
+        "monitor": "?int"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
           "payload": {},
@@ -299,7 +409,10 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "monitor": "?int", "contains": "?str" },
+      "inp": {
+        "monitor": "?int",
+        "contains": "?str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm",
@@ -308,7 +421,10 @@
         "contains": "str",
         "matched": "bool"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
           "payload": {},
@@ -316,8 +432,14 @@
             "ok": false,
             "connector": "browser-control",
             "target": "kvm",
-            "capture": { "ok": false, "error": "no working screenshot tool (grim/import/scrot/maim/gnome-screenshot)" },
-            "ocr": { "ok": false, "error": "no screenshot path for OCR" },
+            "capture": {
+              "ok": false,
+              "error": "no working screenshot tool (grim/import/scrot/maim/gnome-screenshot)"
+            },
+            "ocr": {
+              "ok": false,
+              "error": "no screenshot path for OCR"
+            },
             "contains": "",
             "matched": false
           }
@@ -329,12 +451,18 @@
       "effect": "command",
       "reversible": true,
       "inverseRoute": "session/command/launch",
-      "inp": { "hard": "?bool", "browser": "?str" },
+      "inp": {
+        "hard": "?bool",
+        "browser": "?str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:kvm"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
           "payload": {},
@@ -423,15 +551,22 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "expr": "str" },
+      "inp": {
+        "expr": "str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:cdp"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "expr": "document.title" },
+          "payload": {
+            "expr": "document.title"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -445,15 +580,24 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "text": "?str", "role": "?str", "selector": "?str" },
+      "inp": {
+        "text": "?str",
+        "role": "?str",
+        "selector": "?str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:cdp"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "text": "Login" },
+          "payload": {
+            "text": "Login"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -468,15 +612,26 @@
       "version": "v1",
       "effect": "command",
       "reversible": false,
-      "inp": { "value": "str", "text": "?str", "role": "?str", "selector": "?str" },
+      "inp": {
+        "value": "str",
+        "text": "?str",
+        "role": "?str",
+        "selector": "?str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:cdp"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
-          "payload": { "value": "hello", "selector": "#search" },
+          "payload": {
+            "value": "hello",
+            "selector": "#search"
+          },
           "result": {
             "ok": false,
             "connector": "browser-control",
@@ -491,12 +646,17 @@
       "version": "v1",
       "effect": "query",
       "reversible": false,
-      "inp": { "output": "?str" },
+      "inp": {
+        "output": "?str"
+      },
       "out": {
         "connector": "const:browser-control",
         "target": "const:cdp"
       },
-      "errors": ["precondition-unmet", "degraded-backend"],
+      "errors": [
+        "precondition-unmet",
+        "degraded-backend"
+      ],
       "examples": [
         {
           "payload": {},
@@ -505,6 +665,29 @@
             "connector": "browser-control",
             "target": "cdp",
             "error": "no screenshot data"
+          }
+        }
+      ]
+    },
+    "doctor/query/report": {
+      "version": "v1",
+      "effect": "query",
+      "reversible": false,
+      "inp": {},
+      "out": {
+        "connector": "str",
+        "version": "str",
+        "status": "str"
+      },
+      "errors": [],
+      "examples": [
+        {
+          "payload": {},
+          "result": {
+            "ok": true,
+            "connector": "browser-control",
+            "version": "0.1.0",
+            "status": "ready"
           }
         }
       ]
