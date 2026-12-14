@@ -1,0 +1,302 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://cdp/page/command/click",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/page/command/click"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://cdp/page/command/fill",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/page/command/fill"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://cdp/page/command/navigate",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/page/command/navigate"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://cdp/page/query/eval",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/page/query/eval"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://cdp/page/query/screenshot",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/page/query/screenshot"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://cdp/page/query/tabs",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/page/query/tabs"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://cdp/session/command/launch",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/session/command/launch"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://cdp/session/query/find",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://cdp/session/query/find"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://chrome/page/command/screenshot",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://chrome/page/command/screenshot"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://chrome/page/query/dom",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://chrome/page/query/dom"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://chrome/page/query/text",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://chrome/page/query/text"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://desktop/page/command/open",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://desktop/page/command/open"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://desktop/page/command/screenshot",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://desktop/page/command/screenshot"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://desktop/system/query/browsers",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://desktop/system/query/browsers"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://host/doctor/query/report",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/input/command/click",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/input/command/click"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/input/command/hotkey",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/input/command/hotkey"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/input/command/type",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/input/command/type"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/page/command/click-text",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/page/command/click-text"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/page/command/navigate",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/page/command/navigate"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://kvm/screen/query/capture",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/screen/query/capture"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "read"
+      ],
+      "id": "browser://kvm/screen/query/inspect",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/screen/query/inspect"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/session/command/close",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/session/command/close"
+    },
+    {
+      "content_sha256": "sha256:b4d7474c0cf06f369f2d73c7d1116bde25063b682489ac489aeb35adaa7bd7d1",
+      "effects": [
+        "write"
+      ],
+      "id": "browser://kvm/session/command/launch",
+      "scheme": "browser",
+      "source_id": "BROWSER_CONTROL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_browser_control/connector.manifest.json",
+      "uri": "browser://kvm/session/command/launch"
+    }
+  ],
+  "entry_count": 24,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "BROWSER_CONTROL_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_browser_control/connector.registry.policy",
+  "spec_sha256": "sha256:b96abe239ae6dae066e89291af50ca140ac44fe7c98ee73d8a8d129dc29774e8",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

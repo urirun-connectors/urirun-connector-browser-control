@@ -1,0 +1,26 @@
+# wellmanifest.registry/toon@1 projection=BROWSER_CONTROL_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[24]{id,uri,source_kind,effects}:
+  browser://cdp/page/command/click,browser://cdp/page/command/click,connector,write
+  browser://cdp/page/command/fill,browser://cdp/page/command/fill,connector,write
+  browser://cdp/page/command/navigate,browser://cdp/page/command/navigate,connector,write
+  browser://cdp/page/query/eval,browser://cdp/page/query/eval,connector,read
+  browser://cdp/page/query/screenshot,browser://cdp/page/query/screenshot,connector,read
+  browser://cdp/page/query/tabs,browser://cdp/page/query/tabs,connector,read
+  browser://cdp/session/command/launch,browser://cdp/session/command/launch,connector,write
+  browser://cdp/session/query/find,browser://cdp/session/query/find,connector,read
+  browser://chrome/page/command/screenshot,browser://chrome/page/command/screenshot,connector,write
+  browser://chrome/page/query/dom,browser://chrome/page/query/dom,connector,read
+  browser://chrome/page/query/text,browser://chrome/page/query/text,connector,read
+  browser://desktop/page/command/open,browser://desktop/page/command/open,connector,write
+  browser://desktop/page/command/screenshot,browser://desktop/page/command/screenshot,connector,write
+  browser://desktop/system/query/browsers,browser://desktop/system/query/browsers,connector,read
+  browser://host/doctor/query/report,browser://host/doctor/query/report,connector,read
+  browser://kvm/input/command/click,browser://kvm/input/command/click,connector,write
+  browser://kvm/input/command/hotkey,browser://kvm/input/command/hotkey,connector,write
+  browser://kvm/input/command/type,browser://kvm/input/command/type,connector,write
+  browser://kvm/page/command/click-text,browser://kvm/page/command/click-text,connector,write
+  browser://kvm/page/command/navigate,browser://kvm/page/command/navigate,connector,write
+  browser://kvm/screen/query/capture,browser://kvm/screen/query/capture,connector,read
+  browser://kvm/screen/query/inspect,browser://kvm/screen/query/inspect,connector,read
+  browser://kvm/session/command/close,browser://kvm/session/command/close,connector,write
+  browser://kvm/session/command/launch,browser://kvm/session/command/launch,connector,write
